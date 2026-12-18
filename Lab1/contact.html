@@ -4,66 +4,46 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ติดต่อ | Contact Form</title>
+  <title>ติดต่อ | Pasin Pengranai</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
   <nav class="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="nav-brand">My Portfolio</a>
-      <div class="nav-links">
-        <a href="index.html">ประวัติส่วนตัว</a>
-        <a href="contact.html" class="active">ติดต่อ</a>
-        <button id="theme-toggle" class="theme-btn" type="button">🌙 โหมดมืด</button>
-      </div>
+    <a href="index.html" class="brand">Pasin.dev</a>
+    <div class="nav-links">
+      <a href="index.html">ประวัติส่วนตัว</a>
+      <a href="contact.html" class="active">ติดต่อ</a>
     </div>
   </nav>
 
   <main class="container">
     <section class="card">
-      <h1 class="section-title">ฟอร์มสำหรับติดต่อ</h1>
-      <p style="color: var(--text-muted); margin-bottom: 1.5rem;">
-        กรุณากรอกข้อมูลให้ครบถ้วนทุกช่อง แล้วกดปุ่มส่งข้อความ
-      </p>
-
+      <h2>ติดต่อ</h2>
       <form id="contact-form" novalidate>
-        <div class="form-group">
-          <label for="fullName">ชื่อ-นามสกุล <span class="required">*</span></label>
-          <input type="text" id="fullName" name="fullName" placeholder="กรอกชื่อ-นามสกุลของคุณ">
-          <div id="fullName-error" class="error-text"></div>
-        </div>
+        <label for="fullName">ชื่อ-นามสกุล</label>
+        <input type="text" id="fullName" placeholder="กรอกชื่อ-นามสกุล">
 
-        <div class="form-group">
-          <label for="email">อีเมล <span class="required">*</span></label>
-          <input type="email" id="email" name="email" placeholder="example@email.com">
-          <div id="email-error" class="error-text"></div>
-        </div>
+        <label for="email">อีเมล</label>
+        <input type="email" id="email" placeholder="example@email.com">
 
-        <div class="form-group">
-          <label for="subject">หัวข้อ <span class="required">*</span></label>
-          <input type="text" id="subject" name="subject" placeholder="เรื่องที่ต้องการติดต่อ">
-          <div id="subject-error" class="error-text"></div>
-        </div>
+        <label for="subject">หัวข้อ</label>
+        <input type="text" id="subject" placeholder="เรื่องที่ต้องการติดต่อ">
 
-        <div class="form-group">
-          <label for="message">ข้อความ <span class="required">*</span></label>
-          <textarea id="message" name="message" rows="5" placeholder="พิมพ์ข้อความของคุณที่นี่..."></textarea>
-          <div id="message-error" class="error-text"></div>
-        </div>
+        <label for="message">ข้อความ</label>
+        <textarea id="message" rows="4" placeholder="พิมพ์ข้อความของคุณ..."></textarea>
 
-        <div class="action-row">
+        <p id="form-error" class="error"></p>
+
+        <div class="actions">
           <button type="submit" class="btn">ส่งข้อความ</button>
-          <a href="index.html" class="btn btn-secondary">กลับหน้าประวัติส่วนตัว</a>
+          <a href="index.html" class="btn btn-outline">กลับหน้าหลัก</a>
         </div>
       </form>
     </section>
   </main>
 
-  <footer class="footer">
-    &copy; 2026 ประวัติส่วนตัว - FullStack Lab 1
-  </footer>
-
+  <footer class="footer">&copy; 2026 Pasin Pengranai</footer>
   <script src="script.js"></script>
 </body>
 
