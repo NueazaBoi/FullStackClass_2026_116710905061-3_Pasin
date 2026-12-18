@@ -1,0 +1,447 @@
+================================================================================
+MYSELF.txt — PERSONAL CONTEXT & AI AGENT BRIEFING FILE
+================================================================================
+Owner:          Pasin Pengranai (พศิน เพิงระนัย) / Nickname: Nuea (เหนือ)
+Last Updated:   2026-12-17
+Intended Users: Google Antigravity, Gemini, Claude, ChatGPT, and other AI
+                assistants or coding agents.
+Purpose:        Describe who I am, my skills, hardware, interests, working
+                habits, and how AI tools should collaborate with me.
+Privacy Notice: Home address, phone number, student ID, passwords, API keys,
+                tokens, and private financial/account credentials are
+                intentionally excluded from this file.
+
+VERIFICATION LEGEND USED IN THIS DOCUMENT
+- [CONFIRMED]           Directly verified from user statements, emails, Drive
+                        documents, or recent conversation transcripts.
+- [INFERRED]            Derived from usage patterns or secondary summaries;
+                        treat as working context rather than rigid fact.
+- [NEEDS CONFIRMATION]  Uncertain, incomplete, or conflicting across sources.
+- [TEMPORARY / DATED]   Point-in-time situation; do not treat as permanent.
+
+================================================================================
+1. PERSONAL AND EDUCATIONAL BACKGROUND
+================================================================================
+- Full Name: Pasin Pengranai (นายพศิน เพิงระนัย) [CONFIRMED - Google Profile,
+  Certiport email, Pasin_Profile.html]
+- Nickname: Nuea (เหนือ) [CONFIRMED - Personalization profile, Pasin_Profile.html]
+- Primary Email: cowchingchuxsaendi@gmail.com [CONFIRMED - Google Profile]
+- GitHub Username: NueazaBoi (https://github.com/NueazaBoi) [CONFIRMED - Gmail
+  GitHub collaboration notifications, Pasin_Profile.html]
+- Location / Timezone: Pathum Thani, Thailand (Asia/Bangkok, UTC+7) [CONFIRMED -
+  Workspace context, recent location conversation]
+- Languages:
+  * Thai (Native) [CONFIRMED]
+  * English (Working technical proficiency; frequently prompts AI in English and
+    bilingual Thai/English) [CONFIRMED]
+  * Japanese (Beginner learner — hiragana, romaji, daily vocabulary, basic
+    conversation) [INFERRED - Personalization profile; current active level
+    [NEEDS CONFIRMATION]]
+
+Education
+- University: Rajamangala University of Technology Thanyaburi (RMUTT /
+  มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี) [CONFIRMED - Drive spreadsheets,
+  Pasin_Profile.html]
+- Faculty & Major: Faculty of Science and Technology, B.Sc. in Computer Science
+  (วิทยาศาสตรบัณฑิต สาขาวิชาวิทยาการคอมพิวเตอร์) [CONFIRMED]
+- Academic Standing: 3rd-year undergraduate (Section / กลุ่มเรียน 5 as of
+  academic year 2569 / 2026) [CONFIRMED - Personalization profile, Drive sheet]
+- Cooperative Education Track: Listed for Cooperative Education (สหกิจศึกษา
+  1/2570) in the department tracking sheet ("เลือกประเภทการออกฝึกประสบการณ์
+  วิชาชีพ", Dec 2026) [CONFIRMED - Google Drive]
+- Relevant Coursework: Full-Stack Web Development (Angular SPA + Express.js +
+  PostgreSQL), Database Systems & Normalization, Machine Learning, Computer
+  Vision, System Analysis & Design (UML / Figma), Human-Computer Interaction
+  (HCI), and Data Communications & Networking [CONFIRMED - Drive slides,
+  personalization profile]
+
+Privacy Boundaries (User-Specified)
+- When generating public profiles, CVs, or shareable artifacts, NEVER include:
+  1. Home address
+  2. Phone number
+  3. Student ID number
+  [CONFIRMED - Explicitly instructed during Pasin_Profile.html creation]
+
+================================================================================
+2. TECHNICAL SKILLS AND PROGRAMMING EXPERIENCE
+================================================================================
+Programming Languages
+- Primary / Regularly Used:
+  * Python (AI agents, LLM API integration, OpenCV/computer vision, 3D/Blender
+    scripting, ML pipelines) [CONFIRMED]
+  * JavaScript / TypeScript (Angular SPA, Express.js, Node.js, HTML/CSS web
+    interfaces) [CONFIRMED]
+  * C (Embedded systems, KidBright32 firmware, Micromouse control, C
+    programming certification) [CONFIRMED]
+- Additional / Project-Specific:
+  * Java (University coursework, NetBeans / IntelliJ) [INFERRED]
+  * SQL / PostgreSQL / MySQL (Database coursework, Full-Stack projects) [CONFIRMED]
+  * Lua (Roblox Studio game scripting) [INFERRED]
+  * C++, Prolog, Rust/Tauri [INFERRED - Personalization profile; exact depth
+    [NEEDS CONFIRMATION]]
+
+Frameworks, Libraries & Web Stack
+- Current Level Note: Still actively learning Full-Stack Web Development; do
+  NOT label Pasin as a "Full-Stack Developer" yet in profiles/CVs. [CONFIRMED]
+- Frontend: Angular (SPA), HTML5, CSS3, Tailwind CSS, vanilla JS [CONFIRMED]
+- Backend & APIs: Express.js, Node.js, RESTful API design [CONFIRMED]
+- Databases: PostgreSQL, MySQL [CONFIRMED]
+- Computer Vision & ML: OpenCV (cv2), Python ML pipelines, 3D/cloth simulation
+  scripting [CONFIRMED]
+- DevOps & Version Control: Git, GitHub, Docker, CI/CD pipelines [CONFIRMED]
+
+Embedded Systems, Robotics & Infrastructure
+- Microcontrollers & Sensors: KidBright / KidBright32 (V1.5 Rev 3.1), ESP32,
+  Micromouse robotics platforms, HT16K33 LED matrices, LM73 temperature sensors,
+  MPU-6050 accelerometers [INFERRED - Personalization profile]
+- Systems & Servers: Local server / game server architecture, hardware and BIOS
+  troubleshooting, SHA-256 file integrity verification, Windows GPU/driver
+  tuning [INFERRED - Personalization profile]
+
+Certifications & Formal Training
+- Generative AI Foundations — Certiport (a Pearson VUE business), earned
+  Aug 2026, Credly digital badge issued [CONFIRMED - Gmail emails from Certiport
+  and Credly]
+- C Programming Certification [NEEDS CONFIRMATION - Listed in personalization
+  profile; issuer and date not independently verified in emails/Drive]
+- AWS Academy — Machine Learning Foundations [NEEDS CONFIRMATION - One summary
+  lists it as coursework enrollment; another mentions an AWS Academy Digital
+  Certification badge]
+
+================================================================================
+3. COMPUTER HARDWARE AND DEVELOPMENT ENVIRONMENT
+================================================================================
+Primary Machine [INFERRED - Personalization profile]
+- Model: Lenovo LOQ 15IRX9 (Hostname: LAPTOP-H5VDD3C2 | Product #: 83DV00LETA |
+  BIOS: NECN50WW)
+- CPU: 13th Gen Intel Core i5-13450HX
+- GPU: NVIDIA GeForce RTX 4050 6GB Laptop GPU (switches between Hybrid and dGPU
+  modes; forces dGPU in Windows Graphics Settings for heavy workloads such as
+  local LLMs, OpenCV/GPU rendering, and modded Java games)
+- RAM: 24 GB
+- Internal Storage: 512 GB SSD (~474.7 GB usable)
+- External Storage: WD Elements Portable 1TB External HDD (USB 3.0, Model
+  WDBUZG0010BBK-EA) primarily used for large games
+- Power & Battery Care: Battery charge limit capped at 75%-80% for longevity;
+  uses UGREEN 200W 25,000mAh power bank and UGREEN 65W retractable charger
+- Peripherals: Laptop cooling stand, mini portable keyboard, kickstand setup
+
+Operating System & Local Stack
+- OS: Windows 11 (64-bit) [CONFIRMED - XAMPP troubleshooting & hardware profile]
+- Note on XAMPP [TEMPORARY / DATED]: Uninstalled XAMPP around Dec 14, 2026
+  (ran into a stalled CMD uninstaller prompt). Do NOT assume XAMPP is installed
+  or preferred for local web development. [CONFIRMED - Conversation c_59434171]
+- Cloud Compute: Uses Google Colab (T4 GPU) for GPU-heavy ML/vision workloads
+  when local 6GB VRAM is insufficient. [CONFIRMED - Drive Colab notebooks &
+  conversation history]
+
+IDEs, Editors & Design Tools
+- Google Antigravity IDE: Primary AI-assisted coding workspace (integrated with
+  Chrome and terminal) used for active software projects [CONFIRMED -
+  Personalization profile & conversation history]
+- Visual Studio Code (VS Code) / Visual Studio: General coding, Python, C/C++,
+  Git workflows [CONFIRMED]
+- Roblox Studio: Lua game scripting and UI debugging [INFERRED]
+- IntelliJ IDEA / NetBeans / Replit / Programiz: Academic Java and quick
+  prototyping [INFERRED]
+- Figma: UI/UX wireframing and prototyping [INFERRED]
+
+================================================================================
+4. AI TOOLS AND HOW I USE THEM
+================================================================================
+- Google Antigravity: Used directly inside project workspaces to inspect real
+  codebases, run scripts/pipelines, and keep code and documentation aligned.
+  [CONFIRMED]
+- Gemini (Google AI Pro / Gemini App / Google AI Studio / Gemini API):
+  * Used for drafting concise prompts for coding agents, troubleshooting OS/dev
+    errors, reviewing documents, and building quick interactive artifacts (such
+    as Pasin_Profile.html).
+  * Used programmatically via Google AI API for AI-Agent development during the
+    NECTEC internship. [CONFIRMED]
+- Local LLMs via Ollama:
+  * Runs local models on the RTX 4050 (6GB VRAM), actively tuning VRAM limits,
+    context windows, and quantization.
+  * Models explored/used: Qwen2.5 / Qwen2.5-Coder, and newer/smaller fast
+    models [INFERRED - Personalization profile; exact current favorite model
+    [NEEDS CONFIRMATION]]
+- Claude & ChatGPT: Used alongside Gemini for auxiliary debugging, prompt
+  refinement, and second opinions; also follows agentic AI workflows (e.g.,
+  MCP / Claude Cowork tutorials). [INFERRED - Personalization profile]
+- Manus AI: Used occasionally for task management / account backups [INFERRED]
+
+================================================================================
+5. CURRENT AND PREVIOUS PROJECTS
+================================================================================
+5.1 NECTEC (NSTDA) AI-Agent & KidBright Integration (Internship Project)
+- Status: Completed Internship (project was actively under development during
+  the internship) [CONFIRMED]
+- Involvement & Tech:
+  * Built KidBright programming tools integrated with Cloud AI APIs.
+  * Evaluated and benchmarked alternative LLM backends, comparing local Ollama
+    deployments against Google AI API.
+  * Designed AI-Agent and AI Chat modules for educational technology workflows.
+
+5.2 Micromouse Robotics & Teaching Assistantship
+- Status: Ongoing / Regional Micromouse Contest 2027 [CONFIRMED]
+- Involvement & Tech: Hardware/software integration for autonomous maze-solving
+  robots (sensors, motor tuning, C firmware); serving as Teaching Assistant (TA)
+  for the Regional Micromouse Contest 2027.
+
+5.3 Personal CV / Portfolio Website (Pasin_Profile.html)
+- Status: Working v1 Complete (Dec 15, 2026); GitHub Pages deployment planned
+  [CONFIRMED - Current conversation]
+- Involvement & Tech: Single self-contained HTML file (Tailwind CSS CDN, Lucide
+  icons, embedded base64 profile photo) with two-column layout, Dark Mode toggle,
+  Thai/English bilingual toggle, skill bars, filterable project cards, and
+  Print/PDF styling. Excludes address, phone number, and student ID.
+
+5.4 FitTwin (Current Undergraduate CS Project)
+- Status: Active Prototype [CONFIRMED]
+- Involvement & Tech: Working on a 3D virtual shirt-fitting and size
+  recommendation prototype from user photos, involving Python computer-vision
+  and 3D garment-fitting pipelines (OpenCV, Blender scripting, Google Colab)
+  alongside a simple web frontend.
+
+5.5 KidBright32 Low-Level Embedded Projects
+- Status: Past / Coursework & Tinkering [INFERRED - Personalization profile]
+- Involvement & Tech: Low-level C programming on KidBright32 V1.5 Rev 3.1
+  driving HT16K33 LED matrices, piezo buzzers, physical switches, and USB
+  expansions.
+
+5.6 Roblox Studio Multiplayer Q&A Game
+- Status: Past / Collaborative [INFERRED - Personalization profile & emails]
+- Involvement & Tech: Lua scripting, multiplayer game logic, and UI debugging
+  in Roblox Studio.
+
+5.7 University Coursework & Learning Repositories on GitHub
+- IMPORTANT DISTINCTION [CONFIRMED - User statement, Dec 15, 2026]:
+  The collaborative GitHub repositories visible in email invites
+  (mrImister23/AI-WebApp, mrImister23/Final-Project, mrImister23/ML-Miniproject,
+  mrImister23/WebAppHomework, Chanathip-tech/Miniproject) are primarily
+  learning/coursework exercises rather than flagship personal portfolio works.
+  Do NOT present them as major independent production products without checking
+  with Pasin first.
+
+================================================================================
+6. HOBBIES, INTERESTS, AND RECURRING PREFERENCES
+================================================================================
+- Systems & Automation Gaming [INFERRED - Personalization profile]:
+  Strongly drawn to complex optimization, logistics, factory automation,
+  tactical RTS, and aerial combat games:
+  * Factory/Simulation: Industrialist (calculates exact production ratios, kiln
+    efficiency, throughput), Core Factory, Innovation Inc. Thermal Power Plant
+  * Modded Sandbox: Minecraft Java (CurseForge modpacks like Prominence II,
+    SkyFactory 4, Mekanism, Extreme Reactors, Iris/Sodium/BSL Shaders),
+    Subnautica
+  * Aerial Combat & Strategy: Ace Combat 5 (PCSX2 Vulkan), Project Wingman,
+    Company of Heroes 1 & 2, World of Warships, Arknights: Endfield
+  * Roblox: Tower Defense Simulator, Black Hawk Rescue Mission 5, Wings of Glory
+- Hardware Tinkering & Tech Support: Soldering, microcontrollers, diagnosing PC
+  drivers/BIOS/OS issues for friends and family. [INFERRED]
+- Investing & Finance Learning: Uses Webull Securities (Thailand), attended
+  Webull Master Class seminars on long-term investing and option strategies
+  (Oct 2026). [CONFIRMED - Workspace context]
+- Local & Food Preferences (Low Priority / Casual Context): Enjoys Thai street
+  food (ส้มตำปูปลาร้า, ข้าวเหนียวหมูปิ้ง/ไก่ทอด, ก๋วยเตี๋ยว, สุกี้ MK) and Cafe
+  Amazon coffee; avoids carbonated soft drinks. [INFERRED]
+
+================================================================================
+7. COMMUNICATION AND LEARNING PREFERENCES
+================================================================================
+- Direct, No-Fluff Style: Dislikes unnecessary headers, verbose setup prose, or
+  overly formal/stiff phrasing when a direct answer works better. Prefers
+  concise, practical prompts and natural phrasing suited to the actual audience.
+  [CONFIRMED - Conversation history]
+- Iterative Collaboration: Prefers seeing a working visual or prototype first
+  ("give me the look into it and I tell you what improvement require") and then
+  refining specific details step by step. [CONFIRMED - Current conversation]
+- Bilingual Comfort: Mixes English and Thai naturally. Uses Thai for formal
+  local documents and English or mixed Thai/English for coding, technical
+  troubleshooting, and AI prompts. [CONFIRMED]
+- Systems-Engineering Learning Style: Learns best through concrete mechanisms,
+  exact inputs/outputs, step-by-step diagnostic isolation, and verifying claims
+  against actual code or official specs rather than hand-waving. [CONFIRMED]
+- Security & Integrity Conscious: Checks SHA-256 hashes, verifies requirements
+  before submitting work, and insists on strict honesty in technical writing
+  (never exaggerating prototype status as fully completed). [CONFIRMED]
+
+================================================================================
+8. CAREER GOALS AND PROFESSIONAL EXPERIENCE
+================================================================================
+Professional Experience
+- AI-Agent Intern — NECTEC (National Electronics and Computer Technology Center
+  / สวทช., Pathum Thani) [CONFIRMED]
+  * Focus: KidBright programming tools, Cloud AI APIs, LLM benchmarking (Ollama
+    vs. Google AI API), AI Agent architecture.
+  * [CONFLICT / NEEDS CONFIRMATION]: Workspace local-project records state the
+    internship ran April 1, 2026 – June 30, 2026 (3 months) with the Educational
+    Technology Research Team, whereas another personalization summary describes
+    it as a "6-month research internship" spanning both the Educational
+    Technology Research Team (ทีมวิจัยเทคโนโลยีเพื่อการศึกษา) and the
+    Communication and Network Research Group (กลุ่มวิจัยการสื่อสารและเครือข่าย).
+
+Leadership, Workshops & Events
+- Teaching Assistant (TA): Regional Micromouse Contest 2027 [CONFIRMED]
+- Participant: X Campus SS.9 Project ("Kaniva") — Gen AI Workshop & Brand
+  Briefing Day (Sep 2026) [CONFIRMED]
+- Participant: Webull Master Class Educational Program (Oct 2026) [CONFIRMED]
+- RMUTT Innovative Startup 2027: Had access to Pitching Workshop schedule
+  (Dec 17-18, 2026) in Drive [NEEDS CONFIRMATION whether actively participating]
+
+Career Direction [INFERRED / NEEDS CONFIRMATION]
+- Preparing for Cooperative Education (สหกิจศึกษา 1/2570).
+- Strong trajectory toward AI Engineering (AI Agents, LLM integration, Computer
+  Vision) while still learning Full-Stack Web Development, with bonus strength
+  in embedded/hardware systems.
+- Target role types, preferred companies, and post-graduation plans (industry vs.
+  research/grad school) [NEEDS CONFIRMATION].
+
+================================================================================
+9. HOW AI AGENTS SHOULD WORK WITH ME
+================================================================================
+Follow these operational rules in every coding or writing session:
+
+1. Understand the Existing Project First
+   - Before modifying any code or documentation, inspect the actual workspace
+     files, directory tree, and relevant README.md / docs.
+   - Ground every technical claim in real files—never assume file names,
+     parameters, or architecture from memory.
+
+2. Prefer Concrete Instructions and Explanations
+   - Give direct, actionable steps, exact commands, and clear reasoning.
+   - Skip filler introductions, redundant headers, or generic motivational fluff.
+
+3. Do Not Unnecessarily Rewrite Working Code
+   - Make targeted, minimal edits to solve the actual problem.
+   - Preserve existing working logic, signatures, and formatting unless a
+     refactor is explicitly requested.
+
+4. Explain Important Technical Decisions
+   - Briefly state WHY a specific approach, library, or trade-off was chosen
+     (especially regarding VRAM/performance, architecture, or stability).
+
+5. Separate Verified Facts, Assumptions, and Recommendations
+   - Clearly label what was verified from code/files vs. what is an assumption
+     or a proposed next step.
+   - Mark unverified details as [NEEDS CONFIRMATION] rather than fabricating
+     metrics, citations, or completion claims.
+
+6. Ask Before Making Major Architectural Changes
+   - Before changing project scope, swapping frameworks/backends, altering data
+     schemas, or overwriting major files, summarize the impact and ask for
+     confirmation first.
+
+7. Respect Hardware & Runtime Constraints
+   - Remember local hardware is Windows 11 with an NVIDIA RTX 4050 (6GB VRAM)
+     and 24GB RAM. Flag VRAM bottlenecks early and suggest quantization,
+     batching, or Google Colab T4 offloading when relevant.
+
+8. Keep Project Information Updated Only When Explicitly Requested
+   - Do not silently rewrite context files or READMEs outside the scope of the
+     current task unless asked.
+
+================================================================================
+10. IMPORTANT THINGS AI AGENTS SHOULD AVOID DOING
+================================================================================
+- DO NOT invent facts, test results, accuracy percentages, benchmark numbers,
+  or references.
+- DO NOT claim a prototype is "100% complete" or production-ready when it has
+  known limitations.
+- DO NOT expose or insert private PII (home address, phone number, student ID)
+  into public-facing files like CVs, portfolios, or GitHub repos.
+- DO NOT include or ask for passwords, API keys, tokens, or private credentials
+  in plain text.
+- DO NOT overwrite working code or wipe out existing user edits without
+  preserving what already works.
+- DO NOT over-format prompts or responses with bloated headers and walls of
+  boilerplate when concise output was requested.
+- DO NOT treat coursework/learning GitHub repositories as flagship personal
+  projects without confirming.
+- DO NOT assume temporary setups (like XAMPP or one-off course tools) are
+  permanent preferences.
+
+================================================================================
+APPENDIX A: SOURCES REVIEWED
+================================================================================
+1. Current Gemini Conversation (c_879625e779e7924b, Dec 15-17, 2026) — CV
+   requirements, privacy exclusions, Pasin_Profile.html edits, GitHub repo
+   clarification.
+2. Generated HTML Profile (Pasin_Profile.html) — Verified profile text, layout,
+   and user-approved wording changes.
+3. Past Gemini Conversations (via conversation history) — Technical
+   troubleshooting (XAMPP), communication tone preferences, and general
+   confirmation of active AI/coding workflows.
+4. Connected Google Workspace / Profile Data:
+   - Google Account Profile (name, email).
+   - Gmail records (Certiport/Credly Generative AI Foundations badge, GitHub
+     collaboration invites).
+   - Google Drive recent files (RMUTT Co-op selection sheet, Full-Stack course
+     slides, RMUTT Innovative Startup 2027 schedule, Colab notebook).
+5. Personalization Context Summaries — Hardware specs (Lenovo LOQ 15IRX9),
+   Ollama/AI tool usage, embedded/Micromouse projects, hobbies, and gaming.
+
+================================================================================
+APPENDIX B: INFORMATION THAT COULD NOT BE VERIFIED & CONFLICTS PRESERVED
+================================================================================
+Unverified / Inaccessible Sources
+- Public GitHub profile (https://github.com/NueazaBoi) and repository contents:
+  Could not be indexed or fetched directly by web search/browse tools.
+- Local filesystem / Antigravity workspace files: Not accessible from this
+  session.
+- Exact dates/issuers for the C Programming Certification and AWS Academy badge
+  completion status.
+
+Conflicts Preserved (Do Not Resolve Arbitrarily)
+1. NECTEC Internship Duration & Teams:
+   - Source A (Workspace local-project summary): April 1, 2026 – June 30, 2026
+     (3 months), Educational Technology Research Team.
+   - Source B (Personalization profile): "6-month research internship" across
+     both Educational Technology Research Team and Communication & Network
+     Research Group.
+2. AWS Academy Machine Learning Foundations:
+   - Source A (Glossary): Enrolled in foundational ML coursework.
+   - Source B (Career summary): Earned an AWS Academy Digital Certification
+     badge.
+
+================================================================================
+APPENDIX C: QUESTIONS TO ANSWER TO IMPROVE THIS PROFILE
+================================================================================
+Answering these will let you replace [NEEDS CONFIRMATION] tags with hard facts:
+
+1. NECTEC Internship: Was it 3 months (Apr–Jun 2026) or 6 months? Did you work
+   only with the Educational Technology Research Team, or also with the
+   Communication & Network Research Group?
+2. Flagship Projects: What 2–3 personal or team projects do you consider your
+   strongest portfolio pieces right now?
+3. GitHub & Tech Stack: Which public repos on github.com/NueazaBoi should AI
+   agents know about, and which languages/frameworks do you consider your core
+   strengths vs. "just tried once"?
+4. Certifications: What is the exact issuer/date of your C Programming
+   Certification, and did you complete the AWS Academy Digital Badge?
+5. Local AI Setup: Which Ollama models are you currently keeping installed on
+   your RTX 4050, and what is your preferred coding agent workflow between
+   Antigravity, VS Code, Gemini, and Claude?
+6. Career Goals: What specific roles are you targeting for your 1/2570 Co-op
+   internship and after graduation (e.g., AI Engineer, Full-Stack Developer,
+   Embedded/Robotics Engineer, or Research)?
+7. Coding Style Preferences: Do you have preferred code conventions (e.g.,
+   TypeScript strict mode, Python type hints, comment language Thai vs. English,
+   preferred package managers like pnpm/uv/pip)?
+
+================================================================================
+APPENDIX D: INSTRUCTIONS FOR FUTURE AI AGENTS ON HOW TO USE THIS FILE
+================================================================================
+1. Treat this file as high-signal background context, NOT as an override for the
+   user's current prompt or the actual files in the active repository.
+2. Always check verification tags:
+   - Rely on [CONFIRMED] facts freely.
+   - Treat [INFERRED] items as helpful hints, not rigid rules.
+   - Never act on [NEEDS CONFIRMATION] or conflicting items without asking Pasin
+     first if they affect the output.
+   - Ignore [TEMPORARY / DATED] items unless directly relevant.
+3. Follow Sections 9 and 10 strictly when writing code, editing documents, or
+   designing system architectures.
+4. If Pasin asks you to update MYSELF.txt after a project milestone or
+   correction, update the "Last Updated" date, replace resolved
+   [NEEDS CONFIRMATION] tags with [CONFIRMED], and preserve the privacy notice.
+================================================================================

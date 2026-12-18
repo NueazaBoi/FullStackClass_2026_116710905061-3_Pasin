@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว | Pasin Pengranai</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- แถบเมนูด้านบน -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">Pasin.dev</a>
+      <div class="nav-links">
+        <a href="index.html" class="active">ประวัติส่วนตัว</a>
+        <a href="contact.html">ติดต่อ</a>
+        <button id="theme-toggle" class="theme-btn" type="button">🌙 โหมดมืด</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- ส่วนหัว: รูปย่อ, ชื่อ, ตำแหน่ง -->
+    <section class="card profile-header">
+      <img src="1797490614064.jpg" alt="นายพศิน เพิงระนัย" class="avatar">
+      <div class="profile-title">
+        <h1>นายพศิน เพิงระนัย (Pasin Pengranai)</h1>
+        <p class="profile-subtitle">นักศึกษาปีที่ 3 สาขาวิทยาการคอมพิวเตอร์ (กำลังศึกษาด้าน AI &amp; Web Development)</p>
+        <span id="greeting-badge" class="greeting-badge">ยินดีต้อนรับ</span>
+      </div>
+    </section>
+
+    <!-- ข้อมูลส่วนตัวและการศึกษา -->
+    <section class="card">
+      <h2 class="section-title">ข้อมูลส่วนตัวและการศึกษา</h2>
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="info-label">ชื่อเล่น</span>
+          <span class="info-value">เหนือ (Nuea)</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">อายุ / ที่อยู่</span>
+          <span class="info-value">21 ปี • ปทุมธานี, ประเทศไทย</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">มหาวิทยาลัย</span>
+          <span class="info-value">ม.เทคโนโลยีราชมงคลธัญบุรี (RMUTT)</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">คณะ / สาขา</span>
+          <span class="info-value">วิทยาศาสตร์และเทคโนโลยี • วิทยาการคอมพิวเตอร์ (ปี 3)</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">อีเมล</span>
+          <span class="info-value">cowchingchuxsaendi@gmail.com</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">GitHub</span>
+          <span class="info-value">
+            <a href="https://github.com/NueazaBoi" target="_blank" style="color: var(--primary); text-decoration: none;">
+              github.com/NueazaBoi
+            </a>
+          </span>
+        </div>
+      </div>
+
+      <!-- ข้อมูลเพิ่มเติม (กดปุ่มเพื่อเปิด/ปิด) -->
+      <div id="more-info" class="hidden" style="margin-top: 1rem;">
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">ภาษา</span>
+            <span class="info-value">ไทย (Native), อังกฤษ (Technical), ญี่ปุ่น (เริ่มต้น)</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">ใบรับรอง (Certificate)</span>
+            <span class="info-value">Generative AI Foundations — Certiport</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">ความสนใจและงานอดิเรก</span>
+            <span class="info-value">AI Agents, หุ่นยนต์/Embedded, เกมแนววางแผนและ Factory Automation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button id="toggle-more-btn" class="btn btn-secondary" type="button">ดูข้อมูลเพิ่มเติม</button>
+        <a href="contact.html" class="btn">ไปที่หน้าติดต่อ</a>
+      </div>
+    </section>
+
+    <!-- ประสบการณ์และโปรเจกต์ -->
+    <section class="card">
+      <h2 class="section-title">ประสบการณ์และโปรเจกต์</h2>
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="info-label">NECTEC (สวทช.) — AI-Agent Intern</span>
+          <span class="info-value">พัฒนา KidBright ร่วมกับ Cloud AI API และเทียบโมเดล Ollama / Google AI</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Micromouse — Teaching Assistant</span>
+          <span class="info-value">ผู้ช่วยสอนแข่งขันหุ่นยนต์ Micromouse 2027 และเขียน Firmware ภาษา C</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">FitTwin — โปรเจกต์ CV (ต้นแบบ)</span>
+          <span class="info-value">ระบบลองเสื้อผ้า 3D จากภาพถ่ายด้วย Python และ OpenCV</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ทักษะทางเทคนิค (คลิกเพื่อดูรายละเอียด) -->
+    <section class="card">
+      <h2 class="section-title">ทักษะ (คลิกเพื่อดูรายละเอียด)</h2>
+      <div class="skills-list">
+        <span class="skill-tag" data-desc="เขียน AI Agents, เชื่อมต่อ LLM API และงาน Computer Vision (OpenCV)">Python</span>
+        <span class="skill-tag" data-desc="พัฒนาเว็บ Frontend ด้วย Angular, HTML5, CSS3 และ Backend ด้วย Node.js / Express.js">JS / TypeScript</span>
+        <span class="skill-tag" data-desc="เขียนโปรแกรมระดับล่าง (Embedded) บนบอร์ด KidBright32 และหุ่นยนต์ Micromouse">C (Embedded)</span>
+        <span class="skill-tag" data-desc="ออกแบบฐานข้อมูลและใช้งาน PostgreSQL / MySQL">SQL / Database</span>
+        <span class="skill-tag" data-desc="ใช้งาน Git, GitHub และ Docker สำหรับจัดการโค้ดและโปรเจกต์">Git &amp; Docker</span>
+      </div>
+      <p id="skill-detail" class="skill-detail">คลิกที่ทักษะด้านบนเพื่อดูรายละเอียดเพิ่มเติม</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    &copy; 2026 นายพศิน เพิงระนัย (Pasin Pengranai)
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
