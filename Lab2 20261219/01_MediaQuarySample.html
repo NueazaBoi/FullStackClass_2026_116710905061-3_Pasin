@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Required for responsive design on mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>01 Responsive &amp; Media Query</title>
+    <style>
+        /* Relative unit: 1rem = 16px */
+        html {
+            font-size: 16px;
+        }
+
+        h1 {
+            font-size: 2rem; /* 32px */
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        /* Prevent images from overflowing the screen */
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Mobile-first: 1 column by default (phone) */
+        .product-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        .card {
+            background-color: lightblue;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        /* Tablet (>= 768px): 2 columns */
+        @media (min-width: 768px) {
+            .product-list {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .card {
+                background-color: lightgreen;
+            }
+        }
+
+        /* Desktop (>= 1200px): 3 columns */
+        @media (min-width: 1200px) {
+            .product-list {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .card {
+                background-color: lightyellow;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Responsive Design</h1>
+        <p>Resize the screen: 1 col (&lt;768px), 2 cols (&ge;768px), 3 cols (&ge;1200px).</p>
+
+        <div class="product-list">
+            <div class="card">Item 1</div>
+            <div class="card">Item 2</div>
+            <div class="card">Item 3</div>
+        </div>
+    </div>
+</body>
+
+</html>

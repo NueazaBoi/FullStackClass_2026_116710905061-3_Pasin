@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>02 Bootstrap Layout &amp; Components</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <div class="container mt-4">
+        <!-- Alert + Badge (Components) -->
+        <div class="alert alert-info">
+            Bootstrap 5 Grid &amp; Components <span class="badge bg-primary">Week 03</span>
+        </div>
+
+        <!-- Header: full width (12 of 12 columns) -->
+        <div class="row mb-3">
+            <div class="col-12">
+                <div class="p-3 bg-primary text-white rounded text-center fw-bold">
+                    Header (col-12)
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 columns underneath (4 + 4 + 4 = 12) with gutter (g-3) -->
+        <div class="row g-3 mb-3">
+            <div class="col-md-4">
+                <div class="card p-3 bg-light border">Column 1 (col-md-4)</div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 bg-light border">Column 2 (col-md-4)</div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 bg-light border">Column 3 (col-md-4)</div>
+            </div>
+        </div>
+
+        <!-- Button (Component) -->
+        <button type="button" class="btn btn-primary">Simple Button</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
