@@ -1,0 +1,30 @@
+<main class="container">
+  <h1>เครื่องคิดเลข (Angular)</h1>
+
+  <div class="form-row">
+    <label for="num1">ตัวแปรที่ 1</label>
+    <input id="num1" type="text" [(ngModel)]="num1" placeholder="เช่น 1" />
+  </div>
+
+  <div class="form-row">
+    <label for="operator">Operator (+, -, *, /)</label>
+    <input id="operator" type="text" [(ngModel)]="operator" placeholder="+ - * /" />
+  </div>
+
+  <div class="form-row">
+    <label for="num2">ตัวแปรที่ 2</label>
+    <input id="num2" type="text" [(ngModel)]="num2" placeholder="เช่น 1" />
+  </div>
+
+  @if (error()) {
+    <p class="error">{{ error() }}</p>
+  }
+
+  <div class="actions">
+    <button type="button" (click)="calculate()">คำนวณ</button>
+    <button type="button" class="clear-btn" (click)="clearHistory()">ล้างประวัติ</button>
+  </div>
+
+  <!-- Child Component แสดงลิสต์ประวัติ -->
+  <app-history-list [items]="history()" />
+</main>

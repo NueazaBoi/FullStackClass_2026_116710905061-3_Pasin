@@ -1,0 +1,13 @@
+<div class="history-box">
+  <h3>ประวัติการคำนวณ</h3>
+
+  @if (items().length === 0) {
+    <p class="empty">ยังไม่มีรายการคำนวณ</p>
+  } @else {
+    <ul>
+      @for (item of items(); track $index) {
+        <li>{{ item }}</li>
+      }
+    </ul>
+  }
+</div>
